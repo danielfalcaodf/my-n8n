@@ -17,3 +17,7 @@ Thumbs.db
 
 # Logs locais
 *.log
+
+# Backups do banco de dados (podem conter dados sensíveis)
+*.dump
+*.sql
