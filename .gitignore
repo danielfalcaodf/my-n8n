@@ -1,0 +1,19 @@
+# Variáveis de ambiente (contém dados sensíveis)
+.env
+
+# Histórico local de arquivos (VS Code Local History — pode conter .env com credenciais)
+.history/
+
+# Arquivos locais compartilhados com o container (não versionar conteúdo)
+local-files/*
+!local-files/.gitkeep
+
+# Dados do n8n caso usados fora do volume Docker (backup local, etc.)
+.n8n/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs locais
+*.log
